@@ -1,5 +1,4 @@
-# Storage Estimator
-
+# Storage Estimator - Feature Version
 ## Purpose
 This program estimates the storage needed for a set of files, how long
 they take to upload, and the total storage needed including backup copies.
