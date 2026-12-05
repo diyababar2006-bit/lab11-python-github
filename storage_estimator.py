@@ -30,4 +30,4 @@ number_of_backup_copies = int(input("Enter number of backup copies: "))
 total_storage_with_backups_mb = total_mb * number_of_backup_copies
 
 # Add at the end with the other prints
-print("Total storage needed:", total, "MB")
+print("Total storage needed for all copies:", total_storage_with_backups_mb, "MB")
