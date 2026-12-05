@@ -1,9 +1,4 @@
-# Storage Estimator - Main Version
-
-## Purpose
-This program estimates the storage needed for a set of files, how long
-they take to upload, and the total storage needed including backup copies.
-
+# Storage Estimator
 ## How to Run
 python storage_estimator.py
 
